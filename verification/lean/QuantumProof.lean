@@ -22,3 +22,4 @@ import QuantumProof.BornRule
 import QuantumProof.Hypergaussian
 import QuantumProof.Superposition
 import QuantumProof.Perceptron
+import QuantumProof.CriticalLine

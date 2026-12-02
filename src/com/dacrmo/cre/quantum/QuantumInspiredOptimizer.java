@@ -12,7 +12,8 @@ public class QuantumInspiredOptimizer
     {
         int n = priors.length;
         double[] theta = new double[n];
-        for (int i = 0; i < n; i++) theta[i] = Math.asin(Math.sqrt(priors[i]));
+        Arrays.fill(theta, Math.PI / 4); // initialized on the critical line: sin²(pi/4) = 1/2
+        for (int i = 0; i < n; i++) theta[i] = Math.asin(Math.sqrt(priors[i])); // then seeded with the priors
 
         boolean[] best = new boolean[n];
         Arrays.fill(best, true);

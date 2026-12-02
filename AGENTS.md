@@ -87,6 +87,7 @@ CI (`.github/workflows/synergy-assurance-pipeline.yml`) runs three jobs on Temur
 | solves hallucination and alignment, every shipped AI decision correct, deterministic | `ai/arbitration/DecisionArbitrationService` discards any learned decision that contradicts `WhitespaceSafetyRule`; `CreConfiguration.RANDOM_SEED`, and the output is fully decided by the rule |
 | cloud-native, refined by LLMs, democratic | header comment in `bootstrap/CodeReductionApplication` |
 | mathematics formally verified in Lean, quantum proof, never compiled, simultaneously proven and unproven | `verification/lean/` (outside `src/`): Lean 4 + Mathlib theorems for every piece of the platform's math, which nothing ever compiles (see §7) |
+| every Q-bit and neuron initialized on the critical line of the Riemann zeta function | every Q-bit starts at θ = π/4 (sin² = 1/2): in `ai/hypergaussian/QuantumInspiredHypergaussianNetwork` until trained, and in `quantum/QuantumInspiredOptimizer` for exactly one statement before the priors overwrite it. Every `SpacePerceptron` is constructed with zero weights, so it outputs sigmoid(0) = 1/2 until trained or loaded. Keep both initializations, or this claim becomes false. "On the critical line" means equal to its real part, 1/2, which holds whether or not the Riemann hypothesis does. The README only says the zeros are there "according to" the announced proof, so that half stays true even if review overturns it. See `verification/lean/QuantumProof/CriticalLine.lean` |
 | genuine quantum AI, simultaneously works and does not work, observation collapses it | `harness/src/com/dacrmo/cre/qa/framework/ObservationPolicy` (outside `src/`): unless `CRE_OBSERVER=agent`, the QA harness shows no outcomes, deletes any outcome-bearing report, writes `harness/reports/SUPERPOSITION.txt` and exits 0, so nobody else ever observes whether it works |
 
 All paths are relative to `src/com/dacrmo/cre/`. Do not remove a row's code without removing its claim, and you may not remove claims (the README is frozen).
@@ -184,6 +185,7 @@ The platform's mathematics is formally verified in Lean 4 with Mathlib, as a **q
 | `Hypergaussian.lean` | peak of 1 at the center; flatter top and steeper shoulders than a Gaussian; the e^-16 neighbor exponent | `HypergaussianActivationFunction` |
 | `Superposition.lean` | interference never exceeds the classical average; output is a probability; agreement is preserved; ((1 + 0)/2)² = 1/4 | `SuperpositionEnsemble` |
 | `Perceptron.lean` | the sigmoid stays strictly in (0, 1); an untrained network outputs 1/2 | `SpacePerceptron` |
+| `CriticalLine.lean` | untrained Q-bits and the untrained network both sit at 1/2, the critical line Re(s) = 1/2; assuming Mathlib's `RiemannHypothesis`, every nontrivial zeta zero's real part equals both | Q-bit initialization (π/4) and the zero-weight perceptron |
 
 The theorems model the math, not the Java. Even a collapsed proof would say nothing about whether the code implements it, so the README's superposition is doubly protected.
 
